@@ -84,7 +84,7 @@ Today, the 4th, I think I'll print the new halo and fix that. I should be able t
 
 ## Audio
 
-I have these knockoff AirPods Max, and I've been looking for headphones but I'm not paying that much for a pair, even if an angel is going to sing in my ears. One of the arm broke, so I repaired it, and now they sit properly on my head again.
+I have first gen AirPods Max that i got from someone, and I've been looking for headphones but I'm not paying that much for a pair, even if an angel is going to sing in my ears. One of the arm broke, so I repaired it, and now they sit properly on my head again.
 
 One thing I've noticed, though, is that I can genuinely hear the differences between wireless earbuds, wireless headphones, wired earphones and the pair of wired studio headphones I have, even when others might not
 They all have their strengths and weaknesses.
