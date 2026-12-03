@@ -1,6 +1,6 @@
 ---
 id: mini_kg7xwx
-title: "The Mandalorian and Grogu Review"
+title: "The Mandalorian and Grogu Movie Review"
 date: "2026-12-03"
 time: "14:15"
 tags: ["movie review","star wars","mid","sci-fi"]
