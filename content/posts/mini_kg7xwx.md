@@ -7,6 +7,8 @@ tags: ["movie review","star wars","mid","sci-fi"]
 featuredExcerpt: "Well, I finally saw it, and it's not that good nor that bad that it deserves a full blog. So here are my thoughts on it. The biggest conflict I took away from the movie was trying to figure out whether this should have been a movie or a TV show. As a movie, it felt too long. While watching it, I kept thinking that it would have worked better as a TV show because there was enough happening to keep things exciting. But then, when I imagined it as…"
 ---
 
+***
+
 Well, I finally saw it, and it's not that good nor that bad that it deserves a full blog. So here are my thoughts on it.
 
 The biggest conflict I took away from the movie was trying to figure out whether this should have been a movie or a TV show.
