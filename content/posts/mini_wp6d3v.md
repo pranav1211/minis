@@ -38,6 +38,7 @@ Weeks went by, and I eventually asked myself, is all of this worth it? Is this i
 ***
 
 The world we live in is so capitalistic and transactional that everything must equate to something else on the same plane, even when it can't.
+
 I do earn, and I do spend. I like food, which is no surprise to me. I'd eat all day if I could, and yet I don't even have breakfast or lunch consistently. Breakfast maybe and lunch only if I'm home, but on workdays lunch is a no.
 
 I do find myself watching videos and reels about food, though. My feeds are full of it. So when the time comes to spend money on it, I hesitate. It's not because I can't afford it, but I think it's because my expectations are skewed. I enjoy eating the food, but when I look at my transaction history, I think maybe I shouldn't have.
@@ -59,6 +60,7 @@ It kinda felt like that to me, too. Writing that sequence made my heart feel hea
 I think I need to put myself under pressure through my own expectations, just so I can prove myself wrong. What I mean is that, when it comes to my projects or blogs, I don't have a schedule or a structure anymore. Maybe, in this post-college life, I need to challenge myself so that if I fail, it destroys me, and then perhaps the work that comes out of it will be good.
 
 I think I'll start with two movie or TV reviews per week, and to make it tougher, I'll probably set a specific day of the week for them to happen.
+
 While I was writing another story, I came across this idea that I need to struggle or borderline destroy myself just so I can be happy. And while that story got a happy ending, fuck that.
 
 In real life, it all doesn't feel so bad. The pressure and the struggle seem like a fair trade to me.
