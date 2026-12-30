@@ -39,7 +39,9 @@ The exercise part.
 Speaking of that, I would like to join a gym. It's just that, for the love of everything, I don't want a trainer. Not because I think I'm better than them, I'm not. It's just that I really would like to do it myself and kinda figure it out on my own. With everything I've been through and seen, I really do trust myself the most.
 
 I think more than that, I just gotta get moving.
+
 \-\-\-
+
 I've been playing Euro Truck Simulator 2 recently and it's kinda fun. Probably gonna download some mods and stuff. I do wanna play so many more games, but the PC is kinda a blocker. I'll see what else I can do. It's not the end of the world. One day I will make it all happen.
 
 I get the idea of doing the thing you wanted to do at a later point because of the circumstances of the now. You can make the argument that at that particular point in time you wanted to do that particular thing, but life isn't just about missed moments, it's also about making new ones. Sure, you didn't have the opportunity at the time, but that doesn't mean it means any less now that you have the chance.
