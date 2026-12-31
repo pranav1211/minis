@@ -19,6 +19,20 @@ Also, the deleted scenes from the movie have been released. I'll watch them, of 
 
 It doesn't hurt to write about them, though. My rating won't change either way. I guess it's just about completing the work in a sense, and in line with the argument I made, it's also about seeing if some of these scenes are what I wanted more of because of what I saw in the movie. It'll be hard not to question whether they should have been there in the first place, but that is the point. I can't judge the movie by what wasn't there, deleted scenes included. What we got was the story being told, the bonus is, well, a bonus.
 
+Also, I'm seeing a lot of abuse and hate directed towards McKenna Grace, and it's honestly shameful to see people engaging in it. Her social media accounts went inactive, and around the same time a deleted scene from the movie was released in which she kills a Gamemaker. Apart from that, I've also seen literal hit pieces against practically everything she does. Like, seriously, get a life.
+
+It's easy to say things online. Even I am guilty of that to some extent, but I don't make it my life's goal, and I do try to be a better human being.
+
+Staying on the point of the movie, I genuinely don't understand the discourse comparing Maysilee's actions to what Gale did in the Mockingjay series. The whole notion that he developed the bombs but didn't know they would be used on children or civilians is a really fuck-all stance, because while he didn't intend for them to be used that way, it was still a fucking bomb, not a cake or whatever.
+
+It's the Oppenheimer argument all over again. He helped develop the bombs, was on the committee involved in selecting the sites, and later regretted it. That regret doesn't absolve him of his involvement or change the fact that he was part of something that orchestrated the deaths of thousands of people.
+
+I get that it's a movie and a piece of fiction, but when you boil it down to the core argument, it's all about perception and politics. Maysilee killing the Gamemaker is a situation where she is up against someone actively working for the Capitol and participating in the system that put her there in the first place.
+
+It's the same reason I think the people in the Capitol are still fundamentally bad people, because they cheered on children being murdered in the name of entertainment. Their distance from the actual act doesn't suddenly make their participation innocent.
+
+This whole drama and discourse keeps hammering my belief that media literacy is genuinely a rare thing, I notice. Everyone wants to jump on the train, but very few are willing to actually sit down and discuss anything.
+
 ***
 
 My reviews of Dune 3 and Doomsday, I'm gonna let those take time. I've realised that if I try to rush them, I feel bad about it and end up doing the bare minimum. I'm not really writing them for anyone, so there is no deadline. The thing is, setting and not setting deadlines are both dangerous in their own ways. Either way you're putting constraints on yourself that you can begin to wonder need to exist in the first place.
