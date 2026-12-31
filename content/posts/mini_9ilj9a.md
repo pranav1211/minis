@@ -13,7 +13,7 @@ It is the end of 2027 and while I do have my start-of-the-year post, minis and u
 
 ***
 
-The first thing I wanna get off my chest is just how hot that scene in The Hunger Games: Sunrise on the Reaping is where Haymitch and Maysilee are hugging and you see Maysilee's bicep. I for real thought you couldn't get guns in the arena but I was proven wrong.
+The first thing I wanna get off my chest is just how hot that scene in The Hunger Games: Sunrise on the Reaping is where Haymitch and Maysilee are hugging and you see Mckenna Grace's bicep. I for real thought you couldn't get guns in the arena but I was proven wrong.
 
 Also, the deleted scenes from the movie have been released. I'll watch them, of course, along with a rewatch of the full movie. Whether I add anything to the review is something I'll consider once I've watched them, because I wrote the review specifically about what is there and not what isn't in regards to the book.
 
